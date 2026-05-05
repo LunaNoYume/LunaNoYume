@@ -1,0 +1,1270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LunaNoYume sells Japanese-inspired sticker sheets, kawaii stationery, and 3D printed models from California.">
+  <title>LunaNoYume | Japanese Stationery & 3D Printed Models</title>
+  <style>
+    :root {
+      --ink: #202322;
+      --muted: #676d68;
+      --paper: #fbfaf6;
+      --shell: #f2efe7;
+      --rose: #df7465;
+      --rose-dark: #a94f43;
+      --mint: #89b9a7;
+      --blue: #6f98b5;
+      --sun: #e5b84d;
+      --line: rgba(32, 35, 34, .14);
+      --shadow: 0 24px 60px rgba(38, 48, 42, .12);
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid var(--line);
+      background: rgba(251, 250, 246, .9);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      width: min(1160px, calc(100% - 32px));
+      min-height: 68px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      border: 1px solid rgba(32, 35, 34, .16);
+      border-radius: 50%;
+      background: #fff;
+      position: relative;
+      box-shadow: 0 12px 26px rgba(38, 48, 42, .12);
+      overflow: hidden;
+    }
+
+    .brand-logo::before {
+      content: "";
+      position: absolute;
+      width: 27px;
+      height: 20px;
+      left: 8px;
+      top: 14px;
+      border-radius: 50% 50% 46% 46%;
+      background:
+        repeating-linear-gradient(110deg, transparent 0 7px, rgba(63, 65, 62, .2) 7px 9px),
+        #9da19a;
+    }
+
+    .brand-logo::after {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      left: 7px;
+      top: 10px;
+      border-radius: 50%;
+      background: #aeb2ac;
+      box-shadow: 16px 14px 0 -5px #888d86;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 11px 17px;
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      background: var(--ink);
+      color: white;
+      font-weight: 850;
+      box-shadow: 0 12px 24px rgba(34, 34, 37, .18);
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 28px rgba(34, 34, 37, .2);
+    }
+
+    .button.secondary {
+      background: #fff;
+      color: var(--ink);
+      border-color: var(--line);
+      box-shadow: none;
+    }
+
+    .button.rose {
+      background: #2f6652;
+    }
+
+    .hero {
+      min-height: calc(100vh - 68px);
+      display: grid;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(251,250,246,.98) 0%, rgba(251,250,246,.92) 48%, rgba(238,236,228,.28) 100%),
+        radial-gradient(circle at 80% 22%, rgba(255,255,255,.8), transparent 24%),
+        linear-gradient(135deg, #fbfaf6 0%, #ece9df 48%, #d7ded6 100%);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 110px;
+      background: linear-gradient(0deg, var(--paper), rgba(251, 250, 246, 0));
+      pointer-events: none;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: min(58vw, 700px);
+      aspect-ratio: 1 / 1;
+      right: max(-110px, -7vw);
+      top: 9%;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 35% 31%, #fff 0 5%, transparent 5.4%),
+        radial-gradient(circle at 58% 70%, #fff 0 4%, transparent 4.4%),
+        radial-gradient(circle at 66% 33%, rgba(255,255,255,.78) 0 7%, transparent 7.4%),
+        conic-gradient(from 160deg, #e5b84d, #89b9a7, #f2efe7, #c6beb2, #e5b84d);
+      box-shadow: inset 0 0 0 30px rgba(255,255,255,.34), 0 34px 90px rgba(61, 81, 70, .18);
+      transform: rotate(-10deg);
+    }
+
+    .hero-art {
+      position: absolute;
+      right: max(20px, 8vw);
+      bottom: 70px;
+      width: min(38vw, 470px);
+      aspect-ratio: 1.25 / 1;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .cat-scene {
+      position: absolute;
+      inset: 0;
+    }
+
+    .cat-pillow {
+      position: absolute;
+      left: 6%;
+      right: 7%;
+      bottom: 10%;
+      height: 33%;
+      border-radius: 50% 50% 42% 42%;
+      background: linear-gradient(135deg, #f2d47f, #d8c899);
+      box-shadow: 0 28px 55px rgba(38, 48, 42, .16);
+    }
+
+    .cat-body {
+      position: absolute;
+      left: 18%;
+      right: 16%;
+      bottom: 24%;
+      height: 42%;
+      border-radius: 52% 48% 48% 52%;
+      background:
+        repeating-linear-gradient(105deg, transparent 0 24px, rgba(59, 62, 60, .17) 24px 32px),
+        #9da19a;
+      box-shadow: inset 0 -16px 0 rgba(0,0,0,.05);
+    }
+
+    .cat-head {
+      position: absolute;
+      width: 30%;
+      aspect-ratio: 1 / 1;
+      left: 13%;
+      bottom: 42%;
+      border-radius: 50%;
+      background:
+        repeating-linear-gradient(105deg, transparent 0 16px, rgba(59, 62, 60, .16) 16px 21px),
+        #aeb2ac;
+    }
+
+    .cat-head::before,
+    .cat-head::after {
+      content: "";
+      position: absolute;
+      top: -5%;
+      width: 32%;
+      height: 32%;
+      background: #aeb2ac;
+      clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    }
+
+    .cat-head::before {
+      left: 11%;
+      transform: rotate(-12deg);
+    }
+
+    .cat-head::after {
+      right: 11%;
+      transform: rotate(12deg);
+    }
+
+    .cat-face {
+      position: absolute;
+      width: 62%;
+      height: 32%;
+      left: 21%;
+      top: 47%;
+      border-radius: 999px;
+      background:
+        radial-gradient(circle at 42% 56%, #6b6e68 0 4%, transparent 4.6%),
+        radial-gradient(circle at 58% 56%, #6b6e68 0 4%, transparent 4.6%),
+        linear-gradient(90deg, transparent 0 28%, #6b6e68 28% 31%, transparent 31% 69%, #6b6e68 69% 72%, transparent 72%);
+      opacity: .9;
+    }
+
+    .cat-tail {
+      position: absolute;
+      right: 10%;
+      bottom: 39%;
+      width: 26%;
+      height: 20%;
+      border: 18px solid #92978f;
+      border-left-color: transparent;
+      border-bottom-color: transparent;
+      border-radius: 50%;
+      transform: rotate(24deg);
+    }
+
+    .cat-z {
+      position: absolute;
+      color: #6f98b5;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      opacity: .82;
+    }
+
+    .cat-z.one {
+      right: 12%;
+      top: 8%;
+      font-size: 30px;
+    }
+
+    .cat-z.two {
+      right: 23%;
+      top: 20%;
+      font-size: 20px;
+    }
+
+    .hero-card {
+      position: absolute;
+      border: 1px solid rgba(34, 34, 37, .14);
+      border-radius: 10px;
+      background: rgba(255,255,255,.9);
+      box-shadow: 0 24px 50px rgba(38, 48, 42, .16);
+    }
+
+    .hero-card.sheet-a {
+      width: 44%;
+      height: 58%;
+      left: 3%;
+      top: 18%;
+      transform: rotate(-11deg);
+    }
+
+    .hero-card.sheet-b {
+      width: 48%;
+      height: 64%;
+      right: 2%;
+      top: 8%;
+      transform: rotate(8deg);
+      background: #fffdf9;
+    }
+
+    .hero-card.print {
+      width: 42%;
+      height: 32%;
+      left: 32%;
+      bottom: 6%;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #f4f6f8, #d7e0e7);
+    }
+
+    .hero-card.sheet-a::before,
+    .hero-card.sheet-a::after,
+    .hero-card.sheet-b::before,
+    .hero-card.sheet-b::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      box-shadow: inset 0 -8px 0 rgba(0,0,0,.08);
+    }
+
+    .hero-card.sheet-a::before {
+      width: 38px;
+      height: 38px;
+      left: 24%;
+      top: 22%;
+      background: var(--sun);
+    }
+
+    .hero-card.sheet-a::after {
+      width: 46px;
+      height: 36px;
+      right: 20%;
+      bottom: 24%;
+      background: var(--mint);
+      border-radius: 45% 55% 50% 50%;
+    }
+
+    .hero-card.sheet-b::before {
+      width: 52px;
+      height: 52px;
+      right: 22%;
+      top: 25%;
+      background: var(--rose);
+    }
+
+    .hero-card.sheet-b::after {
+      width: 42px;
+      height: 42px;
+      left: 21%;
+      bottom: 24%;
+      background: var(--blue);
+      border-radius: 40% 60% 55% 45%;
+    }
+
+    .hero-card.print::before {
+      content: "";
+      position: absolute;
+      left: 28%;
+      right: 28%;
+      top: -46%;
+      height: 95%;
+      background: linear-gradient(135deg, #ffffff, #b6c4ce);
+      clip-path: polygon(50% 0, 78% 28%, 66% 78%, 50% 100%, 34% 78%, 22% 28%);
+    }
+
+    .hero-inner {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 72px 0 110px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--rose-dark);
+      font-size: 13px;
+      font-weight: 850;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin-bottom: 20px;
+      font-size: clamp(48px, 9vw, 112px);
+      line-height: .9;
+      letter-spacing: 0;
+    }
+
+    .hero-copy {
+      max-width: 570px;
+      margin-bottom: 28px;
+      color: #4d4852;
+      font-size: clamp(18px, 2.4vw, 22px);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(96px, 150px));
+      gap: 10px;
+    }
+
+    .stat {
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, .72);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 24px;
+      line-height: 1.05;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    section {
+      padding: 86px 0;
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 24px;
+      margin-bottom: 28px;
+    }
+
+    .section-head h2 {
+      max-width: 680px;
+      margin-bottom: 0;
+      font-size: clamp(32px, 5vw, 58px);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      max-width: 410px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-weight: 650;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .category {
+      min-height: 360px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .category-media {
+      min-height: 210px;
+      position: relative;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .category-media.stickers {
+      background:
+        radial-gradient(circle at 24% 26%, #fff 0 10%, transparent 11%),
+        radial-gradient(circle at 72% 38%, #fff 0 9%, transparent 10%),
+        linear-gradient(135deg, #f7dfb6, #c8dfd4 50%, #fbfaf6);
+    }
+
+    .category-media.models {
+      background:
+        linear-gradient(145deg, rgba(255,255,255,.35), transparent),
+        linear-gradient(135deg, #c6d7df, #f0d6a0);
+    }
+
+    .category-media.supplies {
+      background:
+        radial-gradient(circle at 80% 18%, rgba(255,255,255,.72), transparent 18%),
+        linear-gradient(135deg, #e7ddd1, #c8dfd4 56%, #f2d47f);
+    }
+
+    .sticker-sheet,
+    .model-scene,
+    .binder-scene {
+      width: min(78%, 260px);
+      aspect-ratio: 1 / 1;
+      position: relative;
+    }
+
+    .sheet {
+      position: absolute;
+      inset: 10%;
+      border: 2px solid rgba(34, 34, 37, .12);
+      border-radius: 18px;
+      background: rgba(255,255,255,.86);
+      transform: rotate(-7deg);
+      box-shadow: 0 22px 40px rgba(38, 48, 42, .16);
+    }
+
+    .sticker {
+      position: absolute;
+      border-radius: 50%;
+      background: var(--rose);
+      box-shadow: inset 0 -8px 0 rgba(0,0,0,.08);
+    }
+
+    .sticker.one {
+      width: 46px;
+      height: 46px;
+      top: 26%;
+      left: 28%;
+      background: var(--sun);
+    }
+
+    .sticker.two {
+      width: 58px;
+      height: 58px;
+      top: 38%;
+      right: 26%;
+      background: var(--mint);
+      border-radius: 42% 58% 50% 50%;
+    }
+
+    .sticker.three {
+      width: 52px;
+      height: 38px;
+      bottom: 25%;
+      left: 38%;
+      background: var(--blue);
+      border-radius: 55% 45% 50% 50%;
+    }
+
+    .model-base {
+      position: absolute;
+      left: 18%;
+      right: 18%;
+      bottom: 17%;
+      height: 22%;
+      border-radius: 50%;
+      background: rgba(34, 34, 37, .14);
+      filter: blur(1px);
+    }
+
+    .model-shape {
+      position: absolute;
+      left: 28%;
+      bottom: 25%;
+      width: 44%;
+      height: 52%;
+      background: linear-gradient(135deg, #fff 0%, #e5ecf2 38%, #b9c6d1 100%);
+      clip-path: polygon(48% 0, 66% 18%, 78% 44%, 66% 78%, 51% 100%, 31% 78%, 22% 46%, 30% 18%);
+      box-shadow: 0 20px 40px rgba(39, 54, 65, .18);
+    }
+
+    .model-shape::before,
+    .model-shape::after {
+      content: "";
+      position: absolute;
+      top: 31%;
+      width: 42%;
+      height: 24%;
+      background: rgba(255,255,255,.62);
+      clip-path: polygon(0 30%, 100% 0, 78% 100%);
+    }
+
+    .model-shape::before {
+      left: -24%;
+    }
+
+    .model-shape::after {
+      right: -24%;
+      transform: scaleX(-1);
+    }
+
+    .binder {
+      position: absolute;
+      inset: 17% 24%;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 24px 45px rgba(38, 48, 42, .16);
+      transform: rotate(7deg);
+    }
+
+    .binder::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 18px;
+      width: 12px;
+      background: #d8e4dc;
+      border-radius: 16px 0 0 16px;
+    }
+
+    .binder::after {
+      content: "";
+      position: absolute;
+      inset: 27% 24% auto 35%;
+      height: 44%;
+      border: 3px solid #89b9a7;
+      border-radius: 50%;
+    }
+
+    .category-body {
+      padding: 20px;
+    }
+
+    .category-body h3 {
+      margin-bottom: 8px;
+      font-size: 22px;
+    }
+
+    .category-body p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .product-band {
+      background: #ffffff;
+      border-block: 1px solid var(--line);
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filter {
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      padding: 8px 14px;
+      color: var(--muted);
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .filter[aria-pressed="true"] {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .product {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--paper);
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+    }
+
+    .product-visual {
+      aspect-ratio: 1.1 / 1;
+      display: grid;
+      place-items: center;
+      padding: 22px;
+      color: rgba(34, 34, 37, .76);
+      font-size: 76px;
+      font-weight: 900;
+    }
+
+    .product:nth-child(1) .product-visual { background: linear-gradient(135deg, #f0d6a0, #fbfaf6); }
+    .product:nth-child(2) .product-visual { background: linear-gradient(135deg, #d8e4dc, #f3d9a4); }
+    .product:nth-child(3) .product-visual { background: linear-gradient(135deg, #d8e4ea, #f2efe7); }
+    .product:nth-child(4) .product-visual { background: linear-gradient(135deg, #e7c7bd, #d8e4dc); }
+    .product:nth-child(5) .product-visual { background: linear-gradient(135deg, #c8d6df, #e9e1d5); }
+    .product:nth-child(6) .product-visual { background: linear-gradient(135deg, #f2d47f, #c8dfd4); }
+    .product:nth-child(7) .product-visual { background: linear-gradient(135deg, #e1c0b7, #c7d9e2); }
+    .product:nth-child(8) .product-visual { background: linear-gradient(135deg, #d7e2c9, #ead9cc); }
+
+    .product-body {
+      padding: 16px;
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .product h3 {
+      margin-bottom: 0;
+      font-size: 17px;
+      line-height: 1.2;
+    }
+
+    .product p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .product-meta {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      color: var(--rose-dark);
+      font-weight: 900;
+    }
+
+    .mini-link {
+      font-size: 13px;
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .story-copy h2 {
+      font-size: clamp(32px, 5vw, 58px);
+      line-height: 1;
+      margin-bottom: 18px;
+    }
+
+    .story-copy p {
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .value {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+      font-weight: 800;
+    }
+
+    .studio {
+      min-height: 520px;
+      border-radius: var(--radius);
+      background:
+        radial-gradient(circle at 28% 24%, #fff 0 5%, transparent 5.5%),
+        radial-gradient(circle at 66% 30%, #fff 0 4%, transparent 4.5%),
+        linear-gradient(135deg, #f0d6a0 0%, #d9e5dc 34%, #c8d6df 66%, #e7ddd1 100%);
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .studio::before {
+      content: "";
+      position: absolute;
+      left: 12%;
+      top: 16%;
+      width: 72%;
+      height: 48%;
+      border: 1px solid rgba(34, 34, 37, .12);
+      border-radius: 24px;
+      background:
+        linear-gradient(90deg, transparent 0 20%, rgba(185, 63, 88, .18) 20% 24%, transparent 24%),
+        repeating-linear-gradient(0deg, rgba(34,34,37,.08) 0 1px, transparent 1px 35px),
+        rgba(255,255,255,.72);
+      transform: rotate(-4deg);
+      box-shadow: 0 30px 60px rgba(82, 52, 63, .16);
+    }
+
+    .studio::after {
+      content: "";
+      position: absolute;
+      right: 15%;
+      top: 28%;
+      width: 30%;
+      height: 31%;
+      border-radius: 16px;
+      background:
+        radial-gradient(circle at 50% 42%, transparent 0 22%, #f0f4f6 23% 37%, transparent 38%),
+        linear-gradient(135deg, #ffffff, #c7d2dc);
+      box-shadow: 0 26px 50px rgba(56, 64, 72, .16);
+      transform: rotate(8deg);
+    }
+
+    .studio-note {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 22px;
+      padding: 18px;
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.9);
+      backdrop-filter: blur(12px);
+    }
+
+    .studio-note strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .reviews {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    blockquote {
+      margin: 0;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+      box-shadow: 0 16px 36px rgba(82, 52, 63, .08);
+    }
+
+    blockquote p {
+      margin-bottom: 18px;
+      color: #413c45;
+      font-weight: 650;
+    }
+
+    cite {
+      color: var(--muted);
+      font-style: normal;
+      font-weight: 850;
+    }
+
+    .cta {
+      padding: 76px 0;
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .cta h2 {
+      margin-bottom: 10px;
+      font-size: clamp(34px, 6vw, 72px);
+      line-height: .98;
+    }
+
+    .cta p {
+      max-width: 620px;
+      margin-bottom: 0;
+      color: rgba(255,255,255,.72);
+      font-size: 18px;
+    }
+
+    footer {
+      padding: 30px 0;
+      color: var(--muted);
+      background: #fff;
+      border-top: 1px solid var(--line);
+      font-weight: 700;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        min-height: 820px;
+        background: linear-gradient(180deg, #fbfaf6 0%, #f2efe7 52%, #f0d6a0 100%);
+      }
+
+      .hero-art {
+        width: min(72vw, 360px);
+        right: 5vw;
+        bottom: 40px;
+        opacity: .82;
+      }
+
+      .categories,
+      .products,
+      .reviews,
+      .story-grid,
+      .cta-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .products {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .section-head h2 {
+        margin-bottom: 12px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .nav {
+        width: min(100% - 24px, 1160px);
+      }
+
+      .brand span:last-child {
+        font-size: 15px;
+      }
+
+      .hero-inner,
+      .container {
+        width: min(100% - 24px, 1160px);
+      }
+
+      .stats,
+      .products,
+      .values {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions .button {
+        width: 100%;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="LunaNoYume home">
+        <span class="brand-logo" aria-hidden="true"></span>
+        <span>Luna No Yume</span>
+      </a>
+      <div class="nav-links">
+        <a href="#collections">Collections</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#story">Our Story</a>
+        <a href="https://www.etsy.com/shop/LunaNoYume?ref=seller-platform-mcnav">Shop Etsy</a>
+      </div>
+      <a class="button rose" href="https://www.etsy.com/shop/LunaNoYume?ref=seller-platform-mcnav" aria-label="Shop LunaNoYume on Etsy">Shop now</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <div class="cat-scene">
+          <span class="cat-z one">z</span>
+          <span class="cat-z two">z</span>
+          <span class="cat-pillow"></span>
+          <span class="cat-tail"></span>
+          <span class="cat-body"></span>
+          <span class="cat-head"><span class="cat-face"></span></span>
+        </div>
+      </div>
+      <div class="hero-inner">
+        <span class="eyebrow">Japanese stationery · 3D printed models · California made</span>
+        <h1 id="hero-title">LunaNoYume</h1>
+        <p class="hero-copy">Dreamy sticker sheets, cheerful desk treasures, and custom-color 3D printed decor made for journals, cozy workspaces, gifts, and collectors.</p>
+        <div class="hero-actions">
+          <a class="button rose" href="https://www.etsy.com/shop/LunaNoYume?ref=seller-platform-mcnav">Shop the Etsy Store</a>
+          <a class="button secondary" href="#favorites">View Best Picks</a>
+        </div>
+        <div class="stats" aria-label="Shop highlights">
+          <div class="stat"><strong>277</strong><span>shop items</span></div>
+          <div class="stat"><strong>1.4k</strong><span>Etsy sales</span></div>
+          <div class="stat"><strong>4.9</strong><span>average rating</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections">
+      <div class="container">
+        <div class="section-head">
+          <h2>Small joys for planners, desks, and gifting.</h2>
+          <p>Browse by mood: soft stationery, useful organizers, or tactile 3D printed pieces with personality.</p>
+        </div>
+        <div class="categories">
+          <article class="category">
+            <div class="category-media stickers" aria-hidden="true">
+              <div class="sticker-sheet">
+                <div class="sheet"></div>
+                <span class="sticker one"></span>
+                <span class="sticker two"></span>
+                <span class="sticker three"></span>
+              </div>
+            </div>
+            <div class="category-body">
+              <h3>Kawaii Sticker Sheets</h3>
+              <p>Animals, food, zodiac minis, washi sheets, and Japanese-inspired designs for journals and happy mail.</p>
+              <a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume?section_id=53080741">Shop sticker sheets</a>
+            </div>
+          </article>
+          <article class="category">
+            <div class="category-media models" aria-hidden="true">
+              <div class="model-scene">
+                <span class="model-base"></span>
+                <span class="model-shape"></span>
+              </div>
+            </div>
+            <div class="category-body">
+              <h3>3D Printed Models</h3>
+              <p>Desk decor, wine holders, fidgets, statues, gaming stands, and custom-color display pieces.</p>
+              <a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume?section_id=53080743">Shop 3D prints</a>
+            </div>
+          </article>
+          <article class="category">
+            <div class="category-media supplies" aria-hidden="true">
+              <div class="binder-scene">
+                <span class="binder"></span>
+              </div>
+            </div>
+            <div class="category-body">
+              <h3>Stationery Supplies</h3>
+              <p>Sticker binders, sticky tabs, sticker packs, patches, and little tools that keep creativity close.</p>
+              <a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume">Shop all supplies</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="favorites" class="product-band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Fresh finds from the shop.</h2>
+          <p>Representative products from LunaNoYume’s Etsy catalog, grouped so visitors can quickly find what fits.</p>
+        </div>
+        <div class="toolbar" aria-label="Filter products">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="stickers" aria-pressed="false">Stickers</button>
+          <button class="filter" type="button" data-filter="prints" aria-pressed="false">3D Prints</button>
+          <button class="filter" type="button" data-filter="supplies" aria-pressed="false">Supplies</button>
+        </div>
+        <div class="products">
+          <article class="product" data-type="stickers">
+            <div class="product-visual" aria-hidden="true">犬</div>
+            <div class="product-body">
+              <h3>Toy Poodle Sticker Sheet</h3>
+              <p>Mini puppy planner stickers for journals, notebooks, and dog-lover gifts.</p>
+              <div class="product-meta"><span>$4.15</span><a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume">Buy on Etsy</a></div>
+            </div>
+          </article>
+          <article class="product" data-type="prints">
+            <div class="product-visual" aria-hidden="true">🍷</div>
+            <div class="product-body">
+              <h3>Wine & Glass Holder</h3>
+              <p>Wood-look single bottle stand with two hanging wine glass slots.</p>
+              <div class="product-meta"><span>$24.99</span><a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume">Buy on Etsy</a></div>
+            </div>
+          </article>
+          <article class="product" data-type="prints">
+            <div class="product-visual" aria-hidden="true">✦</div>
+            <div class="product-body">
+              <h3>Geometric Faith Figurines</h3>
+              <p>Modern 11 cm statues in solid-color PLA for desks, shelves, and altars.</p>
+              <div class="product-meta"><span>$14.99</span><a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume">Buy on Etsy</a></div>
+            </div>
+          </article>
+          <article class="product" data-type="prints">
+            <div class="product-visual" aria-hidden="true">⌁</div>
+            <div class="product-body">
+              <h3>Walking Egg Fidget</h3>
+              <p>A clicky little desk buddy with custom color options for restless hands.</p>
+              <div class="product-meta"><span>$11.99</span><a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume">Buy on Etsy</a></div>
+            </div>
+          </article>
+          <article class="product" data-type="prints">
+            <div class="product-visual" aria-hidden="true">🎧</div>
+            <div class="product-body">
+              <h3>Headphone & Controller Stands</h3>
+              <p>Gaming desk docks, wall hooks, and sculptural holders in custom solids.</p>
+              <div class="product-meta"><span>$24.99+</span><a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume">Buy on Etsy</a></div>
+            </div>
+          </article>
+          <article class="product" data-type="stickers">
+            <div class="product-visual" aria-hidden="true">海</div>
+            <div class="product-body">
+              <h3>Sea Lion Washi Sheet</h3>
+              <p>Decorative washi stickers for planners, scrapbooks, and creative stationery projects.</p>
+              <div class="product-meta"><span>$3.89</span><a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume">Buy on Etsy</a></div>
+            </div>
+          </article>
+          <article class="product" data-type="supplies">
+            <div class="product-visual" aria-hidden="true">▤</div>
+            <div class="product-body">
+              <h3>Cat Paw Sticky Tabs</h3>
+              <p>Page flags for books, study notes, journals, planners, and cozy annotation sessions.</p>
+              <div class="product-meta"><span>$6.50</span><a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume">Buy on Etsy</a></div>
+            </div>
+          </article>
+          <article class="product" data-type="supplies">
+            <div class="product-visual" aria-hidden="true">♡</div>
+            <div class="product-body">
+              <h3>Kawaii Sticker Binder</h3>
+              <p>A mini organizer album for collectors, artists, journalers, and crafters.</p>
+              <div class="product-meta"><span>$19.66</span><a class="mini-link" href="https://www.etsy.com/shop/LunaNoYume">Buy on Etsy</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="container story-grid">
+        <div class="story-copy">
+          <span class="eyebrow">Felicia · Antonio · Luna</span>
+          <h2>A cozy shop inspired by art, tools, and everyday delight.</h2>
+          <p>LunaNoYume means “Luna’s Dream.” The shop brings together Felicia’s love of stationery and original artwork with Antonio’s craftsmanship and 3D printing, all inspired by the little moments that make a desk, journal, or gift feel personal.</p>
+          <div class="values">
+            <div class="value">Ships from California</div>
+            <div class="value">Custom requests welcome</div>
+            <div class="value">Free US shipping $35+</div>
+            <div class="value">Fast seller responses</div>
+          </div>
+        </div>
+        <div class="studio" role="img" aria-label="A colorful creative studio workspace">
+          <div class="studio-note">
+            <strong>Made for collectors and creative routines.</strong>
+            <span>Use the shop link for current inventory, sale prices, color choices, and checkout.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="review-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="review-title">Customers notice the charm.</h2>
+          <p>Recent Etsy review themes highlight cute designs, fast shipping, and friendly service.</p>
+        </div>
+        <div class="reviews">
+          <blockquote>
+            <p>“AMAZING!! Great work for stickers. The seller was so nice.”</p>
+            <cite>Jayden · Etsy buyer</cite>
+          </blockquote>
+          <blockquote>
+            <p>“Fast shipping, and absolutely adorable design. I can't wait to use these for my junk journal.”</p>
+            <cite>Chrissy · Etsy buyer</cite>
+          </blockquote>
+          <blockquote>
+            <p>“Very cute and amazing quality!”</p>
+            <cite>Thomas · Etsy buyer</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta-grid">
+        <div>
+          <h2 id="cta-title">Find your next tiny favorite.</h2>
+          <p>Shop the full LunaNoYume catalog on Etsy for the latest items, sales, shipping estimates, and custom-color options.</p>
+        </div>
+        <a class="button" href="https://www.etsy.com/shop/LunaNoYume?ref=seller-platform-mcnav">Open Etsy Shop</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 LunaNoYume. Independent storefront page.</span>
+      <a href="https://www.etsy.com/shop/LunaNoYume?ref=seller-platform-mcnav">etsy.com/shop/LunaNoYume</a>
+    </div>
+  </footer>
+
+  <script>
+    const filters = document.querySelectorAll(".filter");
+    const products = document.querySelectorAll(".product");
+
+    filters.forEach((filter) => {
+      filter.addEventListener("click", () => {
+        const selected = filter.dataset.filter;
+        filters.forEach((item) => item.setAttribute("aria-pressed", String(item === filter)));
+        products.forEach((product) => {
+          const visible = selected === "all" || product.dataset.type === selected;
+          product.hidden = !visible;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
